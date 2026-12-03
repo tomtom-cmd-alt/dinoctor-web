@@ -1,5 +1,7 @@
 # Dinoctor Web — the scene builder, ported to your browser
 
+**▶ Live: <https://tomtom-cmd-alt.github.io/dinoctor-web/>**
+
 A **full web port of the Dinoctor 0.4.8 cinematic scene builder**. The entire
 engine — places, keyframes, splines, 87 camera moves, the toon renderer — was
 re-written function-by-function in Rust, compiled to WebAssembly, and wrapped

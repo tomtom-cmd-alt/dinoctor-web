@@ -1,0 +1,1683 @@
+{
+  "format": "horizontal",
+  "style": "pixel",
+  "scenes": [
+    {
+      "id": "scene-0-l",
+      "name": "The Desert",
+      "shots": [
+        {
+          "id": "shot-0-3",
+          "place": {
+            "id": "desert",
+            "name": "Desert",
+            "sky": "#F7DD88",
+            "horizon": "#F2E6C9",
+            "floor": "#E9D9A8",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "cactus",
+                "x": -11,
+                "z": -8,
+                "size": 1.1
+              },
+              {
+                "id": "rock",
+                "x": 12,
+                "z": -10
+              },
+              {
+                "id": "bush",
+                "x": 9,
+                "z": -3,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 5,
+          "cast": [
+            {
+              "id": "member-0-4",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "sky-reveal",
+          "strength": 70,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-5",
+              "words": "Somewhere very hot and very far away...",
+              "preset": "bubble",
+              "x": 50,
+              "y": 78,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#FFF7E0"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-6",
+          "place": {
+            "id": "desert",
+            "name": "Desert",
+            "sky": "#F7DD88",
+            "horizon": "#F2E6C9",
+            "floor": "#E9D9A8",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "cactus",
+                "x": -11,
+                "z": -8,
+                "size": 1.1
+              },
+              {
+                "id": "rock",
+                "x": 12,
+                "z": -10
+              },
+              {
+                "id": "bush",
+                "x": 9,
+                "z": -3,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 4,
+          "cast": [
+            {
+              "id": "member-0-7",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "static-medium",
+          "strength": 50,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-8",
+              "words": "This is Pip.",
+              "preset": "bubble",
+              "x": 50,
+              "y": 16,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#FFFFFF"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-9",
+          "place": {
+            "id": "desert",
+            "name": "Desert",
+            "sky": "#F7DD88",
+            "horizon": "#F2E6C9",
+            "floor": "#E9D9A8",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "cactus",
+                "x": -11,
+                "z": -8,
+                "size": 1.1
+              },
+              {
+                "id": "rock",
+                "x": 12,
+                "z": -10
+              },
+              {
+                "id": "bush",
+                "x": 9,
+                "z": -3,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 4,
+          "cast": [
+            {
+              "id": "member-0-a",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "push-in",
+          "strength": 80,
+          "actions": [],
+          "texts": [],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "dip"
+        },
+        {
+          "id": "shot-0-b",
+          "place": {
+            "id": "desert",
+            "name": "Desert",
+            "sky": "#F7DD88",
+            "horizon": "#F2E6C9",
+            "floor": "#E9D9A8",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "cactus",
+                "x": -11,
+                "z": -8,
+                "size": 1.1
+              },
+              {
+                "id": "rock",
+                "x": 12,
+                "z": -10
+              },
+              {
+                "id": "bush",
+                "x": 9,
+                "z": -3,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 3.5,
+          "cast": [
+            {
+              "id": "member-0-c",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "low-angle",
+          "strength": 90,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-d",
+              "words": "Today, Pip feels enormous.",
+              "preset": "bubble",
+              "x": 50,
+              "y": 82,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#FFE9C4"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-e",
+          "place": {
+            "id": "desert",
+            "name": "Desert",
+            "sky": "#F7DD88",
+            "horizon": "#F2E6C9",
+            "floor": "#E9D9A8",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "cactus",
+                "x": -11,
+                "z": -8,
+                "size": 1.1
+              },
+              {
+                "id": "rock",
+                "x": 12,
+                "z": -10
+              },
+              {
+                "id": "bush",
+                "x": 9,
+                "z": -3,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 6,
+          "cast": [
+            {
+              "id": "member-0-f",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            },
+            {
+              "id": "member-0-g",
+              "name": "rock",
+              "source": "object",
+              "ref": "rock",
+              "z": -3,
+              "x": -6,
+              "size": 1
+            },
+            {
+              "id": "member-0-h",
+              "name": "bush",
+              "source": "object",
+              "ref": "bush",
+              "z": -4.5,
+              "x": 5.5,
+              "size": 1
+            }
+          ],
+          "camera": "orbit",
+          "strength": 55,
+          "actions": [],
+          "texts": [],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-i",
+          "place": {
+            "id": "desert",
+            "name": "Desert",
+            "sky": "#F7DD88",
+            "horizon": "#F2E6C9",
+            "floor": "#E9D9A8",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "cactus",
+                "x": -11,
+                "z": -8,
+                "size": 1.1
+              },
+              {
+                "id": "rock",
+                "x": 12,
+                "z": -10
+              },
+              {
+                "id": "bush",
+                "x": 9,
+                "z": -3,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 3,
+          "cast": [
+            {
+              "id": "member-0-j",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "crash-zoom",
+          "strength": 85,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-k",
+              "words": "!!",
+              "preset": "bubble",
+              "x": 50,
+              "y": 30,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#FFD24A"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "dip"
+        }
+      ]
+    },
+    {
+      "id": "scene-0-11",
+      "name": "The Forest",
+      "shots": [
+        {
+          "id": "shot-0-m",
+          "place": {
+            "id": "tn-forest",
+            "name": "Forest",
+            "sky": "#BFE6D0",
+            "horizon": "#E6F4D8",
+            "floor": "#7FB05F",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-tree",
+                "x": -10,
+                "z": -6,
+                "size": 1.3
+              },
+              {
+                "id": "tn-tree",
+                "x": 10,
+                "z": -8,
+                "size": 1.5
+              },
+              {
+                "id": "tn-tree",
+                "x": -15,
+                "z": -14,
+                "size": 1.6
+              },
+              {
+                "id": "tn-tree",
+                "x": 16,
+                "z": -13,
+                "size": 1.4
+              },
+              {
+                "id": "tn-log",
+                "x": 7,
+                "z": -3,
+                "size": 0.9
+              },
+              {
+                "id": "tn-bush",
+                "x": -6,
+                "z": -4,
+                "size": 0.9
+              },
+              {
+                "id": "tn-rock",
+                "x": -11,
+                "z": -2,
+                "size": 0.7
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 4,
+          "cast": [
+            {
+              "id": "member-0-n",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            },
+            {
+              "id": "member-0-p",
+              "name": "tree",
+              "source": "object",
+              "ref": "tree",
+              "z": -6,
+              "x": -7,
+              "size": 1
+            },
+            {
+              "id": "member-0-q",
+              "name": "tree",
+              "source": "object",
+              "ref": "tree",
+              "z": -7,
+              "x": 7.5,
+              "size": 1
+            }
+          ],
+          "camera": "pan-right",
+          "strength": 60,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-o",
+              "words": "Meanwhile, in the forest...",
+              "preset": "bubble",
+              "x": 50,
+              "y": 80,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#E7FFDB"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-r",
+          "place": {
+            "id": "tn-forest",
+            "name": "Forest",
+            "sky": "#BFE6D0",
+            "horizon": "#E6F4D8",
+            "floor": "#7FB05F",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-tree",
+                "x": -10,
+                "z": -6,
+                "size": 1.3
+              },
+              {
+                "id": "tn-tree",
+                "x": 10,
+                "z": -8,
+                "size": 1.5
+              },
+              {
+                "id": "tn-tree",
+                "x": -15,
+                "z": -14,
+                "size": 1.6
+              },
+              {
+                "id": "tn-tree",
+                "x": 16,
+                "z": -13,
+                "size": 1.4
+              },
+              {
+                "id": "tn-log",
+                "x": 7,
+                "z": -3,
+                "size": 0.9
+              },
+              {
+                "id": "tn-bush",
+                "x": -6,
+                "z": -4,
+                "size": 0.9
+              },
+              {
+                "id": "tn-rock",
+                "x": -11,
+                "z": -2,
+                "size": 0.7
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 5,
+          "cast": [
+            {
+              "id": "member-0-s",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            },
+            {
+              "id": "member-0-t",
+              "name": "bush",
+              "source": "object",
+              "ref": "bush",
+              "z": -2,
+              "x": -5,
+              "size": 1
+            }
+          ],
+          "camera": "side-track",
+          "strength": 65,
+          "actions": [],
+          "texts": [],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-u",
+          "place": {
+            "id": "tn-forest",
+            "name": "Forest",
+            "sky": "#BFE6D0",
+            "horizon": "#E6F4D8",
+            "floor": "#7FB05F",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-tree",
+                "x": -10,
+                "z": -6,
+                "size": 1.3
+              },
+              {
+                "id": "tn-tree",
+                "x": 10,
+                "z": -8,
+                "size": 1.5
+              },
+              {
+                "id": "tn-tree",
+                "x": -15,
+                "z": -14,
+                "size": 1.6
+              },
+              {
+                "id": "tn-tree",
+                "x": 16,
+                "z": -13,
+                "size": 1.4
+              },
+              {
+                "id": "tn-log",
+                "x": 7,
+                "z": -3,
+                "size": 0.9
+              },
+              {
+                "id": "tn-bush",
+                "x": -6,
+                "z": -4,
+                "size": 0.9
+              },
+              {
+                "id": "tn-rock",
+                "x": -11,
+                "z": -2,
+                "size": 0.7
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 4,
+          "cast": [
+            {
+              "id": "member-0-v",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "handheld",
+          "strength": 75,
+          "actions": [],
+          "texts": [],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-w",
+          "place": {
+            "id": "tn-forest",
+            "name": "Forest",
+            "sky": "#BFE6D0",
+            "horizon": "#E6F4D8",
+            "floor": "#7FB05F",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-tree",
+                "x": -10,
+                "z": -6,
+                "size": 1.3
+              },
+              {
+                "id": "tn-tree",
+                "x": 10,
+                "z": -8,
+                "size": 1.5
+              },
+              {
+                "id": "tn-tree",
+                "x": -15,
+                "z": -14,
+                "size": 1.6
+              },
+              {
+                "id": "tn-tree",
+                "x": 16,
+                "z": -13,
+                "size": 1.4
+              },
+              {
+                "id": "tn-log",
+                "x": 7,
+                "z": -3,
+                "size": 0.9
+              },
+              {
+                "id": "tn-bush",
+                "x": -6,
+                "z": -4,
+                "size": 0.9
+              },
+              {
+                "id": "tn-rock",
+                "x": -11,
+                "z": -2,
+                "size": 0.7
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 3.5,
+          "cast": [
+            {
+              "id": "member-0-x",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "dutch-tilt",
+          "strength": 60,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-y",
+              "words": "Something is not right.",
+              "preset": "bubble",
+              "x": 50,
+              "y": 18,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#FFD9C9"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-z",
+          "place": {
+            "id": "tn-forest",
+            "name": "Forest",
+            "sky": "#BFE6D0",
+            "horizon": "#E6F4D8",
+            "floor": "#7FB05F",
+            "dark": false,
+            "stars": false,
+            "clouds": false,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-tree",
+                "x": -10,
+                "z": -6,
+                "size": 1.3
+              },
+              {
+                "id": "tn-tree",
+                "x": 10,
+                "z": -8,
+                "size": 1.5
+              },
+              {
+                "id": "tn-tree",
+                "x": -15,
+                "z": -14,
+                "size": 1.6
+              },
+              {
+                "id": "tn-tree",
+                "x": 16,
+                "z": -13,
+                "size": 1.4
+              },
+              {
+                "id": "tn-log",
+                "x": 7,
+                "z": -3,
+                "size": 0.9
+              },
+              {
+                "id": "tn-bush",
+                "x": -6,
+                "z": -4,
+                "size": 0.9
+              },
+              {
+                "id": "tn-rock",
+                "x": -11,
+                "z": -2,
+                "size": 0.7
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 5,
+          "cast": [
+            {
+              "id": "member-0-10",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "crane-up",
+          "strength": 70,
+          "actions": [],
+          "texts": [],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "dip"
+        }
+      ]
+    },
+    {
+      "id": "scene-0-1d",
+      "name": "The City",
+      "shots": [
+        {
+          "id": "shot-0-12",
+          "place": {
+            "id": "tn-city",
+            "name": "City street",
+            "sky": "#8FD0EE",
+            "horizon": "#DDF1F7",
+            "floor": "#B9BCC3",
+            "dark": false,
+            "stars": false,
+            "clouds": true,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-lamp",
+                "x": -9,
+                "z": -3,
+                "size": 1.2
+              },
+              {
+                "id": "tn-lamp",
+                "x": 10,
+                "z": -4,
+                "size": 1.2
+              },
+              {
+                "id": "tn-hydrant",
+                "x": 6,
+                "z": -1.5
+              },
+              {
+                "id": "tn-trash",
+                "x": -6,
+                "z": -5
+              },
+              {
+                "id": "tn-bench",
+                "x": -13,
+                "z": -6,
+                "size": 1.1
+              },
+              {
+                "id": "tn-mailbox",
+                "x": 14,
+                "z": -4.5,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 4,
+          "cast": [
+            {
+              "id": "member-0-13",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "pull-back",
+          "strength": 70,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-14",
+              "words": "The city! Neon and noise.",
+              "preset": "bubble",
+              "x": 50,
+              "y": 80,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#DCEEFF"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-15",
+          "place": {
+            "id": "tn-city",
+            "name": "City street",
+            "sky": "#8FD0EE",
+            "horizon": "#DDF1F7",
+            "floor": "#B9BCC3",
+            "dark": false,
+            "stars": false,
+            "clouds": true,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-lamp",
+                "x": -9,
+                "z": -3,
+                "size": 1.2
+              },
+              {
+                "id": "tn-lamp",
+                "x": 10,
+                "z": -4,
+                "size": 1.2
+              },
+              {
+                "id": "tn-hydrant",
+                "x": 6,
+                "z": -1.5
+              },
+              {
+                "id": "tn-trash",
+                "x": -6,
+                "z": -5
+              },
+              {
+                "id": "tn-bench",
+                "x": -13,
+                "z": -6,
+                "size": 1.1
+              },
+              {
+                "id": "tn-mailbox",
+                "x": 14,
+                "z": -4.5,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 2.5,
+          "cast": [
+            {
+              "id": "member-0-16",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "whip-pan",
+          "strength": 80,
+          "actions": [],
+          "texts": [],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-17",
+          "place": {
+            "id": "tn-city",
+            "name": "City street",
+            "sky": "#8FD0EE",
+            "horizon": "#DDF1F7",
+            "floor": "#B9BCC3",
+            "dark": false,
+            "stars": false,
+            "clouds": true,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-lamp",
+                "x": -9,
+                "z": -3,
+                "size": 1.2
+              },
+              {
+                "id": "tn-lamp",
+                "x": 10,
+                "z": -4,
+                "size": 1.2
+              },
+              {
+                "id": "tn-hydrant",
+                "x": 6,
+                "z": -1.5
+              },
+              {
+                "id": "tn-trash",
+                "x": -6,
+                "z": -5
+              },
+              {
+                "id": "tn-bench",
+                "x": -13,
+                "z": -6,
+                "size": 1.1
+              },
+              {
+                "id": "tn-mailbox",
+                "x": 14,
+                "z": -4.5,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 3,
+          "cast": [
+            {
+              "id": "member-0-18",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "barrel-roll",
+          "strength": 65,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-19",
+              "words": "Whoa!",
+              "preset": "bubble",
+              "x": 50,
+              "y": 26,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#FFE07A"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "shot-0-1a",
+          "place": {
+            "id": "tn-city",
+            "name": "City street",
+            "sky": "#8FD0EE",
+            "horizon": "#DDF1F7",
+            "floor": "#B9BCC3",
+            "dark": false,
+            "stars": false,
+            "clouds": true,
+            "walls": false,
+            "items": [
+              {
+                "id": "tn-lamp",
+                "x": -9,
+                "z": -3,
+                "size": 1.2
+              },
+              {
+                "id": "tn-lamp",
+                "x": 10,
+                "z": -4,
+                "size": 1.2
+              },
+              {
+                "id": "tn-hydrant",
+                "x": 6,
+                "z": -1.5
+              },
+              {
+                "id": "tn-trash",
+                "x": -6,
+                "z": -5
+              },
+              {
+                "id": "tn-bench",
+                "x": -13,
+                "z": -6,
+                "size": 1.1
+              },
+              {
+                "id": "tn-mailbox",
+                "x": 14,
+                "z": -4.5,
+                "size": 0.9
+              }
+            ]
+          },
+          "lighting": {
+            "level": 100,
+            "ambient": "#FFFFFF",
+            "lights": [
+              {
+                "id": "key",
+                "x": 30,
+                "y": 55,
+                "z": 40,
+                "intensity": 100
+              }
+            ]
+          },
+          "seconds": 5,
+          "cast": [
+            {
+              "id": "member-0-1b",
+              "name": "Rabbit",
+              "source": "character",
+              "ref": "rabbit",
+              "z": 0,
+              "size": 1
+            }
+          ],
+          "camera": "static-wide",
+          "strength": 40,
+          "actions": [],
+          "texts": [
+            {
+              "id": "text-0-1c",
+              "words": "The end.",
+              "preset": "bubble",
+              "x": 50,
+              "y": 84,
+              "size": 1.2,
+              "action": "pop",
+              "when": "start",
+              "sweep": {
+                "on": false,
+                "loop_field": false,
+                "when": ""
+              },
+              "glow": {
+                "on": false,
+                "color": "#F7C524",
+                "pulse": false
+              },
+              "color": "#FFFFFF"
+            }
+          ],
+          "lens": {
+            "target": "lead",
+            "distance": 10,
+            "blur": 3.9,
+            "range": 2.6,
+            "show": false
+          },
+          "wiggle": 1,
+          "outro": {},
+          "emotions": [],
+          "talks": [],
+          "paths": {
+            "members": {}
+          },
+          "notes": {
+            "labels": [],
+            "memo": "",
+            "strokes": []
+          },
+          "transition": "cut",
+          "kit": {
+            "letterbox": {
+              "mode": "soft",
+              "size": 12
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "requests": [],
+  "references": []
+}

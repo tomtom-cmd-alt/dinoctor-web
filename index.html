@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dinoctor Web — Cinematic Scene Builder</title>
+<meta name="description" content="Function-by-function web port of the Dinoctor 0.4.8 scene builder. The original Rust engine, compiled to WebAssembly, running in your browser at 60 fps.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2316180f'/%3E%3Crect x='2' y='2' width='12' height='12' fill='%23ffd24a'/%3E%3Crect x='4' y='8' width='2' height='4' fill='%2316180f'/%3E%3Crect x='7' y='8' width='2' height='4' fill='%2316180f'/%3E%3Crect x='10' y='8' width='2' height='2' fill='%2316180f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark" aria-hidden="true"></span>
+      <span id="brand-name">DINOCTOR</span>
+      <span id="brand-chip">web</span>
+      <span id="engine-version" class="mono dim" title="engine build"></span>
+    </div>
+    <nav id="menu" aria-label="Project">
+      <button id="btn-demo" class="btn" title="Load the built-in demo film">Demo</button>
+      <button id="btn-new" class="btn" title="Start an empty project">New</button>
+      <button id="btn-open" class="btn" title="Open a .json project file">Open…</button>
+      <button id="btn-save" class="btn" title="Download the project as .json">Save</button>
+      <span class="menu-sep"></span>
+      <button id="btn-png" class="btn" title="Export the current frame as PNG">Frame PNG</button>
+      <button id="btn-webm" class="btn" title="Record the film to .webm while it plays">Record WebM</button>
+      <span class="menu-sep"></span>
+      <button id="btn-undo" class="btn" title="Undo the last edit (Ctrl+Z)">Undo</button>
+      <button id="btn-hud" class="btn toggle-off" title="Show the live camera state">Cam HUD</button>
+    </nav>
+    <input id="file-input" type="file" accept=".json,application/json" hidden>
+  </header>
+
+  <main id="workarea">
+    <aside id="scenes" aria-label="Scenes and shots">
+      <div class="panel-title-row">
+        <h2>Scenes</h2>
+        <button id="btn-add-scene" class="btn btn-small" title="Add a scene">+ scene</button>
+      </div>
+      <div id="scene-list"></div>
+    </aside>
+
+    <section id="stage" aria-label="Viewport">
+      <div id="canvas-wrap">
+        <canvas id="view" width="640" height="360"></canvas>
+        <div id="cam-hud" class="mono" hidden></div>
+        <div id="shot-tag" class="mono"></div>
+        <div id="rec-dot" hidden title="Recording"></div>
+      </div>
+
+      <div id="transport">
+        <button id="btn-start" class="tbtn" title="Go to start (Home)">⏮</button>
+        <button id="btn-play" class="tbtn tbtn-wide" title="Play / pause (Space)">▶</button>
+        <button id="btn-end" class="tbtn" title="Go to end (End)">⏭</button>
+        <button id="btn-loop" class="tbtn toggle-off" title="Loop playback">↻</button>
+        <label class="speed">speed
+          <select id="sel-speed">
+            <option value="0.25">0.25×</option>
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+          </select>
+        </label>
+        <label class="speed">quality
+          <select id="sel-res">
+            <option value="320">320×180</option>
+            <option value="640" selected>640×360</option>
+            <option value="960">960×540</option>
+          </select>
+        </label>
+        <div id="perf" class="mono">
+          <span id="perf-fps">— fps</span>
+          <span id="perf-engine">— ms</span>
+          <span id="budget-bar" role="progressbar" aria-label="engine share of 16.7 ms frame budget"><i></i></span>
+        </div>
+      </div>
+    </section>
+
+    <aside id="inspector" aria-label="Shot inspector">
+      <div class="panel-title-row">
+        <h2>Shot</h2>
+        <span id="inspector-id" class="mono dim"></span>
+      </div>
+      <div id="inspector-body">
+        <p id="inspector-empty" class="dim">Select a shot in the scene list or the timeline to edit it.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="timeline" aria-label="Timeline">
+    <div id="ruler" class="mono"></div>
+    <div id="track-wrap">
+      <div id="track"></div>
+      <div id="playhead" title="Drag to scrub"></div>
+    </div>
+  </footer>
+
+  <div id="statusbar" class="mono">
+    <span id="st-shot">—</span>
+    <span id="st-time">0.00 s</span>
+    <span id="st-frame">frame 0</span>
+    <span id="st-total"></span>
+    <span id="st-msg" class="dim"></span>
+  </div>
+
+</div>
+<div id="toast" class="mono" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem">Dinoctor Web needs JavaScript + WebAssembly.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

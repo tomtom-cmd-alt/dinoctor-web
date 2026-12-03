@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dinoctor Web</title>
+<script>
+  // GitHub Pages 404 → app: project sites live under /<repo>/, so route
+  // any stray path back to the app root.
+  (function () {
+    var segments = location.pathname.split('/').filter(Boolean);
+    // drop the last (not-found) segment; if the site is a project page the
+    // repo name stays in front, if it is a user page we land on /
+    segments.pop();
+    location.replace(segments.length ? '/' + segments.join('/') + '/' : '/');
+  })();
+</script>
+</head>
+<body>
+<p>Redirecting to <a href="/">Dinoctor Web</a>…</p>
+</body>
+</html>
